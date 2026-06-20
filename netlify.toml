@@ -1,0 +1,30 @@
+# Lawnora — Netlify configuration
+
+# Clean URLs for the portals
+[[redirects]]
+  from = "/customer"
+  to = "/lawnora-customer-portal.html"
+  status = 200
+
+[[redirects]]
+  from = "/staff"
+  to = "/lawnora-staff-portal.html"
+  status = 200
+
+[[redirects]]
+  from = "/admin"
+  to = "/lawnora-admin-portal.html"
+  status = 200
+
+[[redirects]]
+  from = "/reset"
+  to = "/lawnora-reset-password.html"
+  status = 200
+
+# Basic security headers
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
